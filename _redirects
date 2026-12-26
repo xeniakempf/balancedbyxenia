@@ -9,6 +9,13 @@
 /terms-of-service      /terms.html     301
 /terms                 /terms.html     301
 
+# Old Wix pages found in search results -> closest matching page
+/hormone-balancing-for-women    /perimenopause-menopause   301
+/metabolic-balancing-for-women  /perimenopause-menopause   301
+/mental-balancing-for-women     https://www.yourfunctionalmednp.com/  301
+/service-page/integrative-psychiatry-initial-visit  https://www.yourfunctionalmednp.com/  301
+/blog/categories/menopause      /perimenopause-menopause   301
+
 # Old Wix content pages -> matching section on the new home page
 /home                  /               301
 /about                 /#about         301
@@ -17,8 +24,8 @@
 /meet-xenia            /#about         301
 /services              /#paths         301
 /hormone-therapy       /#paths         301
-/womens-health         /#women         301
-/mens-health           /#men           301
+/womens-health         /perimenopause-menopause  301
+/mens-health           /testosterone-therapy-men  301
 /pricing               /#pricing       301
 /fees                  /#pricing       301
 /faq                   /#faq           301
